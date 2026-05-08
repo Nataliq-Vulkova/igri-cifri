@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\STEM-1-5\\Desktop\\10A minkovxs\\cifri-igra\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7BED886F-DDEF-4923-AE53-B120B9B837B1}|cifri-igra\\cifri-igra.csproj|c:\\users\\stem-1-5\\desktop\\10a minkovxs\\cifri-igra\\cifri-igra\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BED886F-DDEF-4923-AE53-B120B9B837B1}|cifri-igra\\cifri-igra.csproj|solutionrelative:cifri-igra\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-5\\Desktop\\10A minkovxs\\cifri-igra\\cifri-igra\\Program.cs",
+              "RelativeDocumentMoniker": "cifri-igra\\Program.cs",
+              "ToolTip": "C:\\Users\\STEM-1-5\\Desktop\\10A minkovxs\\cifri-igra\\cifri-igra\\Program.cs",
+              "RelativeToolTip": "cifri-igra\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:40:58.467Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

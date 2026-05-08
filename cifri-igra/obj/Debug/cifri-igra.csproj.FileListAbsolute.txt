@@ -1,0 +1,8 @@
+C:\Users\STEM-1-5\Desktop\10A minkovxs\cifri-igra\cifri-igra\bin\Debug\cifri-igra.exe.config
+C:\Users\STEM-1-5\Desktop\10A minkovxs\cifri-igra\cifri-igra\bin\Debug\cifri-igra.exe
+C:\Users\STEM-1-5\Desktop\10A minkovxs\cifri-igra\cifri-igra\bin\Debug\cifri-igra.pdb
+C:\Users\STEM-1-5\Desktop\10A minkovxs\cifri-igra\cifri-igra\obj\Debug\cifri-igra.csproj.AssemblyReference.cache
+C:\Users\STEM-1-5\Desktop\10A minkovxs\cifri-igra\cifri-igra\obj\Debug\cifri-igra.csproj.CoreCompileInputs.cache
+C:\Users\STEM-1-5\Desktop\10A minkovxs\cifri-igra\cifri-igra\obj\Debug\cifri-igra.exe
+C:\Users\STEM-1-5\Desktop\10A minkovxs\cifri-igra\cifri-igra\obj\Debug\cifri-igra.pdb
+C:\Users\STEM-1-5\Desktop\10A minkovxs\cifri-igra\cifri-igra\obj\Debug\cifri-igra.exe.config
